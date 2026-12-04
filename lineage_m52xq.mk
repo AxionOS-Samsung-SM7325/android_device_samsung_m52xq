@@ -48,3 +48,8 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint="samsung/m52xqins/m52xq:11/RP1A.200720.012/M526BXXS6CXJ2:user/release-keys" \
     BuildDesc="m52xqins-user 11 RP1A.200720.012 M526BXXS6CXJ2 release-keys"
+
+# AxionOS camera & signing
+AXION_CAMERA_FRONT_INFO := 32
+AXION_CAMERA_REAR_INFO := 64,12,5
+-include vendor/lineage-priv/keys/keys.mk
